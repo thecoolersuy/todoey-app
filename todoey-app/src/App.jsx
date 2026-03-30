@@ -37,7 +37,7 @@ function App() {
   return (
     <TodoProvider value={{ todoList, addTodo, updateTodo, removeTodo, toggleComplete }}>
         <div className="bg-[#f9f9f9] min-h-screen py-10">
-            <div className="max-w-xl mx-auto">  {/* centers everything */}
+            <div className="max-w-xl mx-auto">  
                 
                 <h1 className="text-2xl font-bold text-[#2e2a41] mb-5 text-center">
                     todoey app
