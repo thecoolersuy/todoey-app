@@ -3,6 +3,7 @@ import TodoList from './TodoList'
 import { TodoProvider } from '../context/TodoContext'
 import { useTodo } from '../context/TodoContext'
 import {useState} from 'react'
+import {useDispatch} from 'react-redux'
 
 function TodoForm() {
   const [todoList, setTodoList] = useState("")
@@ -15,6 +16,11 @@ function TodoForm() {
      addTodo({todo : todoList, completed:false})
      setTodoList("")
   }
+// const [theme , setTheme ] = useState("light")
+// const dispatch =useDispatch()
+
+
+
   return (
     <div className="flex gap-3 items-center mx-3">
         <input
