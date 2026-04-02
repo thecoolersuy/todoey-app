@@ -1,16 +1,18 @@
-import {createSlice} from 'react-redux'
+import {createSlice} from '@reduxjs/toolkit'
 
 const initialState = {
-    theme : "light"
+    themeMode : "light"
 }
 export const themeSlice = createSlice({
-    name : theme,
-    initialTheme,
-    reducer:{
+    name : "theme",
+    initialState,
+    reducers:{
         darkTheme: (state,action)=>{
-
+           state.themeMode = "dark"
         },
-        lightTheme:(state,action)=>{}
+        lightTheme:(state,action)=>{
+            state.themeMode = "light"
+        }
     }
  
 })

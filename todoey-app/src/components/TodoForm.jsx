@@ -26,7 +26,7 @@ function TodoForm() {
         <input
             type="text"
             placeholder="+ New Task"
-            className="bg-[#f9f9f9] text-[#2e2a41] text-m font-bold border-dashed border-[#2e2a41] border-2 h-10 p-5 rounded-2xl flex-1"
+            className="bg-[#f9f9f9] dark:bg-[#2e3032] text-[#2e2a41] dark:text-[#d8d7da] text-m font-bold border-dashed border-[#2e2a41] border-2 h-10 p-5 rounded-2xl flex-1"
             value={todoList}
             onChange={(e) => setTodoList(e.target.value)}
         />

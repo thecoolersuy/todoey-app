@@ -21,7 +21,7 @@ function TodoList({todo}) {
 
 
         <div
-            className={`flex border items-center border-black/10 rounded-lg px-3 py-1.5 gap-x-3 shadow-sm shadow-white/50 duration-300  text-black ${
+            className={`flex  items-center rounded-lg px-3 py-1.5 gap-x-3  duration-10 bg-[#f0f5ff] dark:bg-[#2e3032] text-black ${
                 todo.completed ? "bg-[#f4f4f4]" : "bg-[#ffffff]"
             }`}
         >
@@ -34,7 +34,7 @@ function TodoList({todo}) {
             />
             <input
                 type="text"
-                className={`border outline-none w-full bg-transparent rounded-lg ${
+                className={`border outline-none w-full bg-transparent rounded-lg text-[black] dark:text-[#ecebee] ${
                     isTodoEditable ? "border-black/10 px-2" : "border-transparent"
                 } ${todo.completed ? "line-through" : ""}`}
                 value={todoMessage}
